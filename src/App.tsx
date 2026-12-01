@@ -233,7 +233,7 @@ export default function App() {
   return (
     <div className="flex min-h-[100dvh] flex-col">
       {screen === "home" && (
-        <main className="mx-auto w-full max-w-[1000px] px-4 pb-2 pt-5 sm:px-6 sm:pt-7">
+        <main className="mx-auto w-full max-w-[1000px] px-4 pb-2 pt-24 sm:px-6">
           <header className="flex items-center gap-3">
             <Mark />
             <div className="min-w-0">
@@ -284,7 +284,7 @@ export default function App() {
       )}
 
       {screen === "result" && (
-        <main className="mx-auto w-full max-w-[720px] px-4 pb-2 pt-6">
+        <main className="mx-auto w-full max-w-[720px] px-4 pb-2 pt-24">
           <div className="card px-5 py-6 text-center">
             <p className="text-[13px] font-medium text-muted">
               {mode === "mix" ? "Blandade nivåer" : `Nivå ${mode} · ${LEVEL_META[mode].name}`}
