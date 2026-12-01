@@ -102,7 +102,7 @@ export default function Practice({
   const chars = Math.max(2, Math.min(7, input.length + 1));
 
   return (
-    <div className="mx-auto flex w-full max-w-[620px] flex-col px-4 pb-2 pt-3">
+    <div className="mx-auto flex w-full max-w-[620px] flex-col pl-24 pr-4 pb-2 pt-3">
       <div className="grid grid-cols-[auto_1fr_auto] items-center gap-2">
         <button type="button" className="btn-quiet -ml-2" onClick={onQuit} aria-label="Avbryt och gå till nivåvalet">
           <span aria-hidden className="text-[20px] leading-none">
