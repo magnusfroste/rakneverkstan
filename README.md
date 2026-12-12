@@ -1,13 +1,30 @@
 # Räkneverkstan
 
-Gratis träningsapp för ekvationslösning i åk 7–9. Sex nivåer, tio uppgifter per
-omgång, ledtråd och hela lösningen steg för steg. Ingen inloggning, inga kakor,
-ingen spårning och inga nätverksanrop – allt körs i webbläsaren och statistiken
-sparas bara lokalt på enheten.
-
-**Spela:** https://rakneverkstan.skolappar.org · En del av [Skolappar](https://www.skolappar.org) – pedagogiska appar av föräldrar · öppen källkod (MIT)
+Träna ekvationslösning i sex nivåer med ledtrådar och hela lösningen steg för steg. För åk 7–9.
 
 ![Räkneverkstan](public/kort.png)
+
+**Spela:** https://rakneverkstan.skolappar.org · **På Skolappar:** [skolappar.org/app/rakneverkstan](https://www.skolappar.org/app/rakneverkstan) · öppen källkod (MIT)
+
+## Om appen
+
+Räkneverkstan tränar ekvationslösning för åk 7–9 i sex nivåer, från x + a = b upp till parenteser, bråk och x². Varje nivå genererar nya uppgifter, så det finns alltid mer att öva på.
+
+Kör fast? Tryck på Ledtråd för första steget, eller Visa steg för hela den numrerade lösningen. Du svarar med appens eget tangentbord eller det fysiska tangentbordet – bråk som 12/3 och negativa svar godkänns.
+
+Efter varje omgång på tio uppgifter ser du resultat per nivå och din bästa svit. Framstegen sparas lokalt i webbläsaren.
+
+Gratis, ingen inloggning, inga kakor, ingen spårning. Fungerar på iPad, dator och mobil.
+
+## Läroplanen
+
+Räkneverkstan följer Lgr22 och tränar det här centrala innehållet:
+
+- **Matematik, åk 7–9 – Algebra:** Metoder för att lösa linjära ekvationer och enkla andragradsekvationer. (MA.7-9.2.3)
+
+## Om Skolappar
+
+Räkneverkstan är en av apparna på [Skolappar](https://www.skolappar.org) – enkla pedagogiska appar som föräldrar bygger för att göra lärande tillgängligt för alla barn. Apparna följer svensk läroplan (Lgr22), är gratis att använda och är öppen källkod. Räkneverkstan körs på [Shipholm](https://shipholm.com), som driftar appar på servrar i EU.
 
 ## Nivåer
 
@@ -75,35 +92,12 @@ docker run --rm -p 8080:8080 rakneverkstan
 
 `Dockerfile` bygger appen och serverar `dist/` med nginx på port 8080 (`deploy/nginx.conf`).
 
+## Bygg en egen app
+
+Koppla din AI-agent (Claude, ChatGPT, Cursor med flera) till `https://www.skolappar.org/mcp`. Agenten får byggguiden, färdiga startmallar, maskoten Kotten och kontrollerna, och den skickar in den färdiga appen för granskning.
+
+Appen kan publiceras var som helst med en publik https-adress. [Shipholm](https://shipholm.com) är gjort för det: agenten publicerar i ett steg, varje push till `main` blir en ny version och appen körs i Europa.
+
 ## Licens
 
-MIT – se [LICENSE](LICENSE).
-
-## Play it
-
-**https://rakneverkstan.skolappar.org/** – free, no account, works on a tablet, a phone and a computer.
-In the catalogue: https://www.skolappar.org/app/22b88dbd-4917-431f-b04d-269bf5279997
-
-> Träna ekvationslösning i sex nivåer med ledtrådar och hela lösningen steg för steg. För åk 7–9.
-
-## About Skolappar
-
-[Skolappar](https://www.skolappar.org) (formerly skolappar.com) is a free catalogue of learning apps for
-children, made by parents who build apps for their own children with their AI agents. The apps are open
-source: free to play, free to share and free to build on.
-
-## Build your own
-
-Connect your AI agent (Claude, ChatGPT, Hermes, Cursor …) to **`https://www.skolappar.org/mcp`**. It gets the
-build guide, ready-made starters, Kotten the mascot and the checks, and it submits the finished app for review.
-
-Publish the app wherever you like:
-
-- **[Shipholm](https://shipholm.com)** is made for it – your agent publishes in one step, a push to `main` is
-  the deploy, it runs in Europe and small apps are free. It also gives the app recorded Swedish voices,
-  pictures in Skolappar's style and AI of its own.
-- **Vercel, Netlify** or any other web host works just as well – Skolappar only needs a public https address.
-
-## License
-
-MIT – free to use, share and change. See [LICENSE](LICENSE).
+Koden är öppen källkod under MIT-licensen – se [LICENSE](LICENSE).
